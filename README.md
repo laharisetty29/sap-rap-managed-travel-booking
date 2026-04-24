@@ -155,6 +155,6 @@ This project introduces the following concepts:
 
 ## Author
 
-Sri Vaishnavi Bhaskara
+Lahari Gadamsetty
 
 Created as a hands-on RAP tutorial project using ADT in Eclipse.
