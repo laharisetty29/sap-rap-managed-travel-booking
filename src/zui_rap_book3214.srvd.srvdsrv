@@ -1,0 +1,4 @@
+@EndUserText.label: 'service definition for booking cds view'
+define service Zui_rap_book3214 {
+  expose zi_rap_book3214;
+}
